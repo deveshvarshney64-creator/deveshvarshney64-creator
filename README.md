@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=navsharma15&label=Profile%20views&color=0e75b6&style=flat" alt="deveshvarshney64-creator" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=navsharma15" alt="navsharma15" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username="deveshvarshney64-creator" alt="navsharma15" /></a> </p>
 
 - 🔭 I’m currently working on react.js
 
