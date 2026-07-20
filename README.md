@@ -16,7 +16,7 @@
 
 ---
 
-##  About Me
+## 🚀 About Me
 
 * 🎓 B.Tech CSE Student  
 * 💻 Preparing for **Software Engineer roles**  
@@ -75,20 +75,4 @@ Git • GitHub
 <a href="https://github.com/deveshvarshney64-creator" target="blank">
 <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" height="30" width="40" />
 </a>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p>
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=deveshvarshney64-creator&show_icons=true&locale=en&layout=compact" />
-</p>
-
-<p>
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=deveshvarshney64-creator&show_icons=true&locale=en" />
-</p>
-
-<p>
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=deveshvarshney64-creator&" />
 </p>
